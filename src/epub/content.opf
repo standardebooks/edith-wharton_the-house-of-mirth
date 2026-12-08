@@ -31,15 +31,15 @@
 		<dc:title id="title">The House of Mirth</dc:title>
 		<meta property="file-as" refines="#title">House of Mirth, The</meta>
 		<dc:subject id="subject-1">New York (N.Y.)--Fiction</dc:subject>
-		<dc:subject id="subject-2">Psychological fiction</dc:subject>
-		<dc:subject id="subject-3">Single women--Fiction</dc:subject>
-		<dc:subject id="subject-4">Social classes--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh2008108377</meta>
+		<dc:subject id="subject-2">Psychological fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh85108438</meta>
+		<dc:subject id="subject-3">Single women--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2008111421</meta>
+		<dc:subject id="subject-4">Social classes--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh2008111427</meta>
 		<meta property="schema:genre">Fiction</meta>
